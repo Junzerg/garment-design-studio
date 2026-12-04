@@ -1,0 +1,35 @@
+# 本机配置与密钥
+.DS_Store
+.env
+.env.*
+!.env.example
+*.p12
+*.mobileprovision
+*.jks
+*.keystore
+
+# Web 与服务端
+node_modules/
+dist/
+.next/
+coverage/
+*.tsbuildinfo
+*.log
+__pycache__/
+.venv/
+
+# iOS
+DerivedData/
+xcuserdata/
+.build/
+clients/ios/build/
+
+# Android
+.gradle/
+.kotlin/
+clients/android/**/build/
+clients/android/local.properties
+
+# 私有上传与本地仿真产物
+/uploads/
+/artifacts/
