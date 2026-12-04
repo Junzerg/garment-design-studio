@@ -1,6 +1,6 @@
 # Garment Design Studio
 
-一个服务端支持多个终端的 AI 服装设计与仿真平台。产品范围和验收标准见 [PRD](PRD.md)。
+一个服务端支持多个终端的 AI 服装设计与仿真平台。从[文档中心](docs/README.md)进入开工前调研，或查看[当前 PRD](docs/product/prd/README.md)的产品范围和验收标准。
 
 | 目录 | 职责 |
 | --- | --- |
